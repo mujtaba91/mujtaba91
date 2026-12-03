@@ -1,24 +1,40 @@
 ## Hi, I'm Mujtaba 👋
 
-Backend developer. I build APIs in **Go** and **TypeScript** on **PostgreSQL**, and I care most about the parts that break under load: concurrency, auth and data isolation, plus wiring LLMs into backends without letting them make things up.
+Backend-focused full-stack developer working in **Go**, **Node.js / TypeScript**, **PostgreSQL** and **Vue**, based in Karbala, Iraq (UTC+3).
+
+- 🏢 Sole developer of a production Go + PostgreSQL system used by **300+ employees**: real-time messaging, calls, notifications and resource management, with tables of millions of rows.
+- 🔒 Most of my work is on authentication, authorization, transactional logic and integration testing.
+- 🤖 I also build RAG backends that answer only from your own data and say so when they don't know.
+- 💼 Open to **part-time remote contract work** (5–10 h/week).
 
 ### Featured projects
 
-**[ticketing-api](https://github.com/mujtaba91/ticketing-api)** · Go, PostgreSQL, Docker
-Event booking API where a seat can never be sold twice: 50 concurrent bookings on 10 seats, exactly 10 succeed. Refresh-token rotation with reuse detection, keyset pagination, Swagger generated from the handlers, integration tests on a real Postgres in CI.
+**[ticketing-api](https://github.com/mujtaba91/ticketing-api)** · Go, chi, pgx, PostgreSQL, Docker
+Event booking API where a seat can never be sold twice: 50 concurrent bookings on 10 seats, exactly 10 succeed (and the test fails when the lock is removed). Rotating refresh tokens that revoke every session on reuse, organization-scoped roles, keyset pagination, testcontainers + GitHub Actions CI.
 
-**[docs-qa-api](https://github.com/mujtaba91/docs-qa-api)** · TypeScript, Fastify, pgvector, Gemini
-RAG API that answers only from your own documents and cites its sources. When the answer isn't there it says "not found" without calling the model. Users are isolated in SQL, and evals check retrieval against the real model.
+**[docs-qa-api](https://github.com/mujtaba91/docs-qa-api)** · TypeScript, Fastify, PostgreSQL + pgvector, Gemini
+RAG API that answers only from the user's own documents and cites the chunks it used. When the answer isn't there it returns "not found" without calling the model. Users are isolated in SQL, the AI sits behind interfaces with fakes so CI needs no API key, and evals run against the real model.
 
 **[Hackathon](https://github.com/mujtaba91/Hackathon)** · C#, ASP.NET Core, PostgreSQL
-Hackathon project: a developer matchmaking API with skills, connections, chat rooms and Gemini-powered project suggestions for a user or a team.
+Social networking API for developers, built in one week with an international remote team: skills, connections, chat rooms and Gemini-powered project suggestions.
 
-### Stack
+### What I work with
 
-Go · TypeScript / Node.js · C# / .NET · PostgreSQL · pgvector · Docker · GitHub Actions · Testcontainers
+| | |
+|---|---|
+| **Backend** | Go (chi, pgx, squirrel), Node.js (Fastify, Zod), REST, JWT, RBAC, WebSockets |
+| **Data** | PostgreSQL, pgvector, golang-migrate, transactions and row-level locking |
+| **AI** | RAG, embeddings, Gemini API, evals |
+| **Testing & DevOps** | testcontainers, Vitest, Go race detector, Docker, GitHub Actions, Swagger/OpenAPI |
+| **Frontend** | Vue 3, TypeScript |
+| **Also** | C# / ASP.NET Core, React, Firebase Cloud Messaging, LiveKit, Flutter |
 
 ### How I work
 
-- Write down the one rule the system must never break, then prove it with a test.
+- Write down the one rule the system must never break, then prove it with a test that fails without the fix.
 - Explain design decisions and trade-offs in the README, including what I left out on purpose.
 - Keep it boring: one database when one is enough, no framework where a function will do.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/mujtaba-hamoud) · mujtabahamoud1@gmail.com
