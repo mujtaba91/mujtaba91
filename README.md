@@ -1,11 +1,11 @@
-## Hi, I'm Mujtaba 👋
+## Hi, I'm Mujtaba
 
 Backend-focused full-stack developer working in **Go**, **Node.js / TypeScript**, **PostgreSQL** and **Vue**, based in Karbala, Iraq (UTC+3).
 
-- 🏢 Sole developer of a production Go + PostgreSQL system used by **300+ employees**: real-time messaging, calls, notifications and resource management, with tables of millions of rows.
-- 🔒 Most of my work is on authentication, authorization, transactional logic and integration testing.
-- 🤖 I also build RAG backends that answer only from your own data and say so when they don't know.
-- 💼 Open to **part-time remote contract work** (5–10 h/week).
+- Sole developer of a production Go + PostgreSQL system used by **300+ employees**: real-time messaging, calls, notifications and resource management, with tables of millions of rows.
+- Most of my work is on authentication, authorization, transactional logic and integration testing.
+- I also build RAG backends that answer only from your own data and say so when they don't know.
+- Open to **part-time remote contract work** (5–10 h/week).
 
 ### Featured projects
 
