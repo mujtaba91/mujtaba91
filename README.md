@@ -15,6 +15,9 @@ Event booking API where a seat can never be sold twice: 50 concurrent bookings o
 **[docs-qa-api](https://github.com/mujtaba91/docs-qa-api)** · TypeScript, Fastify, PostgreSQL + pgvector, Gemini
 RAG API that answers only from the user's own documents and cites the chunks it used. When the answer isn't there it returns "not found" without calling the model. Users are isolated in SQL, the AI sits behind interfaces with fakes so CI needs no API key, and evals run against the real model.
 
+**[approvals-api](https://github.com/mujtaba91/approvals-api)** · C#, ASP.NET Core 10, EF Core, SQL Server, Docker
+Request approval API (employee → manager → admin) where no step can be skipped and every change is saved together with its audit entry. Optimistic concurrency returns 409 when two people act at once, managers reach only their own department, and requests you can't see return 404. Testcontainers + GitHub Actions CI.
+
 **[Hackathon](https://github.com/mujtaba91/Hackathon)** · C#, ASP.NET Core, PostgreSQL
 Social networking API for developers, built in one week with an international remote team: skills, connections, chat rooms and Gemini-powered project suggestions.
 
@@ -22,12 +25,12 @@ Social networking API for developers, built in one week with an international re
 
 | | |
 |---|---|
-| **Backend** | Go (chi, pgx, squirrel), Node.js (Fastify, Zod), REST, JWT, RBAC, WebSockets |
-| **Data** | PostgreSQL, pgvector, golang-migrate, transactions and row-level locking |
+| **Backend** | Go (chi, pgx, squirrel), Node.js (Fastify, Zod), C# (ASP.NET Core, EF Core), REST, JWT, RBAC, WebSockets |
+| **Data** | PostgreSQL, SQL Server, pgvector, golang-migrate, transactions, row-level locking and optimistic concurrency |
 | **AI** | RAG, embeddings, Gemini API, evals |
-| **Testing & DevOps** | testcontainers, Vitest, Go race detector, Docker, GitHub Actions, Swagger/OpenAPI |
+| **Testing & DevOps** | testcontainers, Vitest, xUnit, Go race detector, Docker, GitHub Actions, Swagger/OpenAPI |
 | **Frontend** | Vue 3, TypeScript |
-| **Also** | C# / ASP.NET Core, React, Firebase Cloud Messaging, LiveKit, Flutter |
+| **Also** | React, Firebase Cloud Messaging, LiveKit, Flutter |
 
 ### How I work
 
